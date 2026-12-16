@@ -102,7 +102,7 @@ h2{font-size:clamp(32px,4.5vw,48px);line-height:1.1;letter-spacing:-.02em;margin
 @media(max-width:600px){.cform{grid-template-columns:1fr}}
 .about .lead{font-size:clamp(30px,3.6vw,46px);line-height:1.18;font-weight:700;letter-spacing:-.02em;max-width:980px;margin:14px 0 64px;color:var(--ink)}
 .about .lead em{font-style:normal;color:var(--or)}
-.ab2{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:start;margin-bottom:72px}
+.ab2{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:start}
 .abtxt p{font-size:18px;color:#444;line-height:1.65}
 .rows{border-top:1px solid var(--ink)}
 .row{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
@@ -135,6 +135,11 @@ h2{font-size:clamp(32px,4.5vw,48px);line-height:1.1;letter-spacing:-.02em;margin
 .tp.on{display:block;animation:fi .4s ease}
 @keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.lead .w{color:var(--ink)}}
+.abtxt .mv2{border-top:0;padding-top:0;margin-top:40px;background:#f6f6f6;border-radius:14px;padding:24px 26px 26px;border-left:3px solid var(--gr)}
+.abtxt .tabs{margin-bottom:14px}
+.abtxt .tp{font-size:17.5px;line-height:1.6;color:#222}
+.abtxt .tpanes{min-height:84px}
+.tab:focus{outline:none}.tab:focus-visible{outline:2px solid var(--gr);outline-offset:4px;border-radius:4px}
 .cta{background:var(--ink);color:#fff;text-align:center}
 .cta h2{color:#fff}
 .cta p{color:#c9c9c9;font-size:19px;margin-bottom:28px}
@@ -183,6 +188,13 @@ footer .bars{display:flex;gap:6px} footer .bars i{width:26px;height:4px}
  <div class="ab2">
   <div class="abtxt rv">
    <p>Somos una unidad de soluciones integrales IT. Contamos con experiencia en entornos corporativos y la aplicamos con un trato cercano, adaptando cada propuesta a la escala y al ritmo de cada proyecto.</p>
+  <div class="mv2 rv">
+  <div class="tabs" role="tablist"><button class="tab on" data-t="0" type="button">Misión</button><button class="tab" data-t="1" type="button">Visión</button><span class="ink"></span></div>
+  <div class="tpanes">
+   <p class="tp on">Brindar soluciones tecnológicas confiables, siguiendo la vanguardia, para que cada cliente pueda enfocarse en lo que importa.</p>
+   <p class="tp">Ser un aliado tecnológico de referencia, reconocido por la calidad y la cercanía de su servicio.</p>
+  </div>
+  </div>
   </div>
   <div class="rows">
    <div class="row rv"><h3>Prevenimos</h3><p>Anticipamos fallas para que todo funcione sin interrupciones.</p></div>
@@ -190,12 +202,6 @@ footer .bars{display:flex;gap:6px} footer .bars i{width:26px;height:4px}
    <div class="row rv"><h3>Acompañamos</h3><p>Adaptamos cada solución a medida que crecen las necesidades.</p></div>
   </div>
  </div>
- <div class="mv2 rv">
-  <div class="tabs" role="tablist"><button class="tab on" data-t="0" type="button">Misión</button><button class="tab" data-t="1" type="button">Visión</button><span class="ink"></span></div>
-  <div class="tpanes">
-   <p class="tp on">Brindar soluciones tecnológicas confiables, siguiendo la vanguardia, para que cada cliente pueda enfocarse en lo que importa.</p>
-   <p class="tp">Ser un aliado tecnológico de referencia, reconocido por la calidad y la cercanía de su servicio.</p>
-  </div>
  </div>
 </div></section>
 
