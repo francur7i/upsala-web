@@ -108,10 +108,32 @@ h2{font-size:clamp(32px,4.5vw,48px);line-height:1.1;letter-spacing:-.02em;margin
 .row{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
 .row h3{font-size:22px;color:var(--ink)}
 .row p{font-size:16.5px;color:#555}
-.mv2{display:grid;grid-template-columns:1fr 1fr;gap:72px;border-top:1px solid var(--line);padding-top:36px}
+.mv2{border-top:1px solid var(--line);padding-top:36px}
 .mv2 h4{color:var(--gr);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
 .mv2 p{font-size:18px;color:#333;line-height:1.6}
 @media(max-width:900px){.ab2,.mv2{grid-template-columns:1fr;gap:36px}.row{grid-template-columns:1fr;gap:4px}}
+.lead .w{color:#d4d4d4;transition:color .35s}
+.lead .w.on{color:var(--ink)}.lead .w.o.on{color:var(--or)}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+.rows .row:nth-child(2){transition-delay:.1s}.rows .row:nth-child(3){transition-delay:.2s}
+.row{position:relative;cursor:default}
+.row:before{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--or);transition:width .45s ease}
+.row h3{transition:color .25s,transform .25s}
+.row p{transition:color .25s}
+.row:hover:before{width:100%}
+.row:hover h3{color:var(--or);transform:translateX(8px)}
+.row:hover p{color:var(--ink)}
+.mv2{display:block}
+.tabs{position:relative;display:inline-flex;gap:36px;margin-bottom:22px}
+.tab{font:inherit;background:none;border:0;cursor:pointer;color:#aaa;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:0 0 10px;transition:color .25s}
+.tab.on{color:var(--gr)}
+.tabs .ink{position:absolute;bottom:0;left:0;height:2px;background:var(--gr);transition:left .3s ease,width .3s ease}
+.tpanes{position:relative;min-height:70px}
+.tp{font-size:clamp(20px,2vw,26px);line-height:1.45;color:var(--ink);max-width:860px;display:none}
+.tp.on{display:block;animation:fi .4s ease}
+@keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.lead .w{color:var(--ink)}}
 .cta{background:var(--ink);color:#fff;text-align:center}
 .cta h2{color:#fff}
 .cta p{color:#c9c9c9;font-size:19px;margin-bottom:28px}
@@ -156,20 +178,23 @@ footer .bars{display:flex;gap:6px} footer .bars i{width:26px;height:4px}
 
 <section class="about" id="acerca"><div class="wrap">
  <div class="label">Acerca de Upsala™</div>
- <p class="lead">Upsala nace para que la tecnología deje de ser una preocupación y pase a ser una <em>herramienta</em>.</p>
+ <p class="lead" id="lead"><span class="w">Upsala</span> <span class="w">nace</span> <span class="w">para</span> <span class="w">que</span> <span class="w">la</span> <span class="w">tecnología</span> <span class="w">deje</span> <span class="w">de</span> <span class="w">ser</span> <span class="w">una</span> <span class="w">preocupación</span> <span class="w">y</span> <span class="w">pase</span> <span class="w">a</span> <span class="w">ser</span> <span class="w">una</span> <span class="w o">herramienta</span><span class="w">.</span></p>
  <div class="ab2">
-  <div class="abtxt">
+  <div class="abtxt rv">
    <p>Somos una unidad de soluciones integrales IT. Contamos con experiencia en entornos corporativos y la aplicamos con un trato cercano, adaptando cada propuesta a la escala y al ritmo de cada proyecto.</p>
   </div>
   <div class="rows">
-   <div class="row"><h3>Prevenimos</h3><p>Anticipamos fallas para que todo funcione sin interrupciones.</p></div>
-   <div class="row"><h3>Resolvemos</h3><p>Abordamos la raíz de cada problema para lograr soluciones duraderas.</p></div>
-   <div class="row"><h3>Acompañamos</h3><p>Adaptamos cada solución a medida que crecen las necesidades.</p></div>
+   <div class="row rv"><h3>Prevenimos</h3><p>Anticipamos fallas para que todo funcione sin interrupciones.</p></div>
+   <div class="row rv"><h3>Resolvemos</h3><p>Abordamos la raíz de cada problema para lograr soluciones duraderas.</p></div>
+   <div class="row rv"><h3>Acompañamos</h3><p>Adaptamos cada solución a medida que crecen las necesidades.</p></div>
   </div>
  </div>
- <div class="mv2">
-  <div><h4>Misión</h4><p>Brindar soluciones tecnológicas confiables, siguiendo la vanguardia, para que cada cliente pueda enfocarse en lo que importa.</p></div>
-  <div><h4>Visión</h4><p>Ser un aliado tecnológico de referencia, reconocido por la calidad y la cercanía de su servicio.</p></div>
+ <div class="mv2 rv">
+  <div class="tabs" role="tablist"><button class="tab on" data-t="0" type="button">Misión</button><button class="tab" data-t="1" type="button">Visión</button><span class="ink"></span></div>
+  <div class="tpanes">
+   <p class="tp on">Brindar soluciones tecnológicas confiables, siguiendo la vanguardia, para que cada cliente pueda enfocarse en lo que importa.</p>
+   <p class="tp">Ser un aliado tecnológico de referencia, reconocido por la calidad y la cercanía de su servicio.</p>
+  </div>
  </div>
 </div></section>
 
@@ -204,6 +229,16 @@ document.querySelectorAll('a[href="#top"]').forEach(a=>a.addEventListener('click
 <script>(function(){
 const it=[...document.querySelectorAll('.si')],ps=[...document.querySelectorAll('.sp')];
 it.forEach(b=>b.addEventListener('click',()=>{const i=b.dataset.i;it.forEach(x=>x.classList.toggle('active',x===b));ps.forEach(p=>p.classList.toggle('active',p.dataset.i===i));if(innerWidth<900)document.querySelector('.spanel').scrollIntoView({behavior:'smooth',block:'start'})}));
+})();</script>
+<script>(function(){
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const ws=[...document.querySelectorAll('#lead .w')],L=document.getElementById('lead');
+function paint(){const r=L.getBoundingClientRect(),vh=innerHeight;let p=(vh*0.85-r.top)/(vh*0.45);p=Math.max(0,Math.min(1,p));const n=Math.round(p*ws.length);ws.forEach((w,i)=>w.classList.toggle('on',i<n))}
+addEventListener('scroll',paint,{passive:true});paint();
+const tabs=[...document.querySelectorAll('.tab')],ink=document.querySelector('.tabs .ink'),tps=[...document.querySelectorAll('.tp')];
+function sel(t){tabs.forEach(x=>x.classList.toggle('on',x===t));tps.forEach((p,i)=>p.classList.toggle('on',i==t.dataset.t));ink.style.left=t.offsetLeft+'px';ink.style.width=t.offsetWidth+'px'}
+tabs.forEach(t=>t.addEventListener('click',()=>sel(t)));sel(tabs[0]);addEventListener('resize',()=>sel(document.querySelector('.tab.on')));
 })();</script>
 </body>
 </html>
