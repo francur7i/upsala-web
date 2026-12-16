@@ -100,6 +100,18 @@ h2{font-size:clamp(32px,4.5vw,48px);line-height:1.1;letter-spacing:-.02em;margin
 .cform .note{text-align:center;font-size:13px;color:#888;margin:0}
 @media(max-width:900px){.svc{grid-template-columns:1fr}.spanel{padding:28px}}
 @media(max-width:600px){.cform{grid-template-columns:1fr}}
+.about .lead{font-size:clamp(30px,3.6vw,46px);line-height:1.18;font-weight:700;letter-spacing:-.02em;max-width:980px;margin:14px 0 64px;color:var(--ink)}
+.about .lead em{font-style:normal;color:var(--or)}
+.ab2{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:start;margin-bottom:72px}
+.abtxt p{font-size:18px;color:#444;line-height:1.65}
+.rows{border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
+.row h3{font-size:22px;color:var(--ink)}
+.row p{font-size:16.5px;color:#555}
+.mv2{display:grid;grid-template-columns:1fr 1fr;gap:72px;border-top:1px solid var(--line);padding-top:36px}
+.mv2 h4{color:var(--gr);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+.mv2 p{font-size:18px;color:#333;line-height:1.6}
+@media(max-width:900px){.ab2,.mv2{grid-template-columns:1fr;gap:36px}.row{grid-template-columns:1fr;gap:4px}}
 .cta{background:var(--ink);color:#fff;text-align:center}
 .cta h2{color:#fff}
 .cta p{color:#c9c9c9;font-size:19px;margin-bottom:28px}
@@ -143,16 +155,19 @@ footer .bars{display:flex;gap:6px} footer .bars i{width:26px;height:4px}
 </div></section>
 
 <section class="about" id="acerca"><div class="wrap">
- <div class="cols">
-  <div><div class="label">Acerca de Upsala™</div>
-  <h2>Tecnología que acompaña</h2></div>
-  <div class="txt">
-   <p>Upsala es una unidad de soluciones integrales IT. Nuestro propósito es que la tecnología deje de ser una preocupación para convertirse en una herramienta.</p>
-   <p>Contamos con experiencia en entornos corporativos y la aplicamos con un trato cercano, adaptando cada propuesta a la escala y al ritmo de cada proyecto.</p>
+ <div class="label">Acerca de Upsala™</div>
+ <p class="lead">Upsala nace para que la tecnología deje de ser una preocupación y pase a ser una <em>herramienta</em>.</p>
+ <div class="ab2">
+  <div class="abtxt">
+   <p>Somos una unidad de soluciones integrales IT. Contamos con experiencia en entornos corporativos y la aplicamos con un trato cercano, adaptando cada propuesta a la escala y al ritmo de cada proyecto.</p>
+  </div>
+  <div class="rows">
+   <div class="row"><h3>Prevenimos</h3><p>Anticipamos fallas para que todo funcione sin interrupciones.</p></div>
+   <div class="row"><h3>Resolvemos</h3><p>Abordamos la raíz de cada problema para lograr soluciones duraderas.</p></div>
+   <div class="row"><h3>Acompañamos</h3><p>Adaptamos cada solución a medida que crecen las necesidades.</p></div>
   </div>
  </div>
- <div class="pillars"><div class="pillar"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Prevenimos</h3><p>Anticipamos fallas para que la tecnología funcione sin interrupciones.</p></div><div class="pillar"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6.5a4 4 0 0 0-5.3 5.3L3.5 17.5l3 3 5.7-5.7a4 4 0 0 0 5.3-5.3l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div><h3>Resolvemos</h3><p>Abordamos la raíz de cada problema para lograr soluciones duraderas.</p></div><div class="pillar"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div><h3>Acompañamos</h3><p>Adaptamos cada solución a medida que crecen las necesidades.</p></div></div>
- <div class="mv">
+ <div class="mv2">
   <div><h4>Misión</h4><p>Brindar soluciones tecnológicas confiables, siguiendo la vanguardia, para que cada cliente pueda enfocarse en lo que importa.</p></div>
   <div><h4>Visión</h4><p>Ser un aliado tecnológico de referencia, reconocido por la calidad y la cercanía de su servicio.</p></div>
  </div>
